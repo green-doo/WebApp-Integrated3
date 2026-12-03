@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>웹 애플리케이션 모음</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; background: #f1f5f9; color: #172b42; font-family: 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif; }
+header { background: #173550; color: white; padding: 60px 24px; text-align: center; }
+header span { font-size: 12px; letter-spacing: 3px; color: #b9d7ef; }
+h1 { font-size: clamp(26px, 5vw, 38px); margin: 16px 0 10px; }
+header p { color: #d6e4ef; margin: 0; line-height: 1.7; }
+main { max-width: 1100px; margin: 0 auto; padding: 40px 24px; }
+h2 { font-size: 20px; margin: 0 0 22px; }
+.cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.card { display: flex; flex-direction: column; min-height: 270px; padding: 26px; border: 1px solid #dce5ee; border-radius: 18px; background: white; color: inherit; text-decoration: none; box-shadow: 0 4px 14px #17355009; transition: transform .2s, box-shadow .2s; }
+.card:hover { transform: translateY(-5px); box-shadow: 0 12px 26px #17355018; }
+.card:focus-visible { outline: 3px solid #2563eb; outline-offset: 4px; }
+.icon { display: grid; place-items: center; width: 64px; height: 64px; border-radius: 16px; font-size: 34px; background: #e8f1ff; }
+.weather .icon { background: #fff3d7; }
+.palace .icon { background: #e1f1e8; }
+h3 { font-size: 21px; margin: 22px 0 8px; }
+.card p { color: #526477; font-size: 14px; line-height: 1.8; margin: 0 0 24px; }
+.launch { margin-top: auto; display: flex; justify-content: space-between; align-items: center; padding: 13px 16px; border-radius: 9px; background: #2463a5; color: white; font-size: 14px; font-weight: bold; }
+.weather .launch { background: #91600d; }
+.palace .launch { background: #25654f; }
+footer { text-align: center; padding: 12px 20px 32px; color: #64748b; font-size: 12px; }
+@media(max-width: 760px) { .cards { grid-template-columns: 1fr; } header { padding: 40px 20px; } main { padding: 28px 18px; } .card { min-height: 230px; } }
+@media(prefers-reduced-motion: reduce) { .card { transition: none; } }
+</style>
+</head>
+<body>
+<header>
+  <span>WEB APPLICATION PORTAL</span>
+  <h1>웹 애플리케이션 모음</h1>
+  <p>지도, 날씨, 문화유산을 한 곳에서 만나보세요.</p>
+</header>
+<main>
+  <h2>애플리케이션 선택</h2>
+  <nav class="cards" aria-label="애플리케이션 목록">
+    <a class="card maps" href="./Seoul_GoogleMaps_GPS_Navigation.html/Seoul_GoogleMaps_GPS_Navigation.html">
+      <span class="icon" aria-hidden="true">🗺️</span>
+      <h3>서울 GPS 길찾기</h3>
+      <p>Google Maps 기반 지도와 현재 위치, 장소 검색 및 경로 탐색 기능을 이용합니다.</p>
+      <span class="launch">앱 실행 <span aria-hidden="true">→</span></span>
+    </a>
+    <a class="card weather" href="./weather_step06/weather-app-integrated.html">
+      <span class="icon" aria-hidden="true">🌤️</span>
+      <h3>지역별 날씨</h3>
+      <p>지역별 기온, 습도, 시간별 날씨와 7일 예보를 확인합니다.</p>
+      <span class="launch">앱 실행 <span aria-hidden="true">→</span></span>
+    </a>
+    <a class="card palace" href="./경복궁앱/경복궁.html">
+      <span class="icon" aria-hidden="true">🏛️</span>
+      <h3>경복궁 문화유산 탐방</h3>
+      <p>경복궁의 역사와 건축물을 소개하고 영상, 음악, 사진 갤러리를 제공합니다.</p>
+      <span class="launch">앱 실행 <span aria-hidden="true">→</span></span>
+    </a>
+  </nav>
+</main>
+<footer>WEB APPLICATION PORTAL · GitHub Pages</footer>
+</body>
+</html>
